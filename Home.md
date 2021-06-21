@@ -3,9 +3,9 @@
 ***
 
 ### [Первые шаги](https://github.com/Bugatt1/online-go.com/wiki/%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%7C-%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D1%83%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8)
-* [Registering an Account](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#creating-a-new-account-signing-up)
-* [Your Account Preferences](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#adjust-everything-to-your-preference)
-* [Your Profile](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#profile)
+* [Создание новой учетной записи](https://github.com/Bugatt1/online-go.com/wiki/%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%7C-%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D1%83%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8#%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9-%D1%83%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8-%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F)
+* [Настройки учетной записи](https://github.com/Bugatt1/online-go.com/wiki/%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%7C-%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D1%83%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B2%D1%81%D0%B5-%D0%BF%D0%BE-%D1%81%D0%B2%D0%BE%D0%B5%D0%BC%D1%83-%D1%83%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%8E)
+* [Ваш профиль](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#profile)
 * [Learning the Rules of Go](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#learning-the-rules-of-go)
 * [Understanding Your Rank](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#your-rating)
 * [Our Terms of Service](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#terms-of-service)
@@ -65,4 +65,3 @@
 ***
 
 _This repository would not be possible without the huge help of our players. Big thanks to all of them. Special thanks namely to: [Conrad_Melville](https://online-go.com/player/391401/), [Flovo](https://online-go.com/player/449941/), [Kosh](https://online-go.com/player/497519/), [Metaphysical Simplicity](https://online-go.com/player/479173/). Feel free to send them a thank you. And most of the mistakes probably fall on my head, and you're welcome to PM me with any ideas/comments - [AdamR](https://online-go.com/player/360861/)_
-
