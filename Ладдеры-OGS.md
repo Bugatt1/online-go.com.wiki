@@ -1,7 +1,7 @@
 Основы ладдеров
 ==============
 
-Ладдеры — отличный способ найти соревновательные матчи на сайте. Их можно считать турниром “Царь горы”. Как только вы присоединитесь к ладдеру, вы начнете с самого низа и попытаетесь проложить себе путь к вершине, бросая вызов игрокам выше вас. There are 3 site-wide ladders, one for each board size: 19x19, 13x13, and 9x9. All ladders are without handicap stones (even games) and have the same correspondence time control settings: [[Fischer|Finding-(starting)-a-game#basic-time-controls-explained]] with 3 day start time, 1 day increment and a max of 3 days. 
+Ладдеры — отличный способ найти соревновательные матчи на сайте. Их можно считать турниром “Царь горы”. Как только вы присоединитесь к ладдеру, вы начнете с самого низа и попытаетесь проложить себе путь к вершине, бросая вызов игрокам выше вас. Есть 3 ладдера уровня сайта, по одному для каждого размера доски: 19x19, 13x13 и 9x9. Все ладдеры без играются без форы (равные партии) и имеют одинаковые настройки контроля времени: [[Часы Фишера|https://github.com/Bugatt1/online-go.com/wiki/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8-%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B3%D1%80%D1%8B#%D0%9E%D0%B1%D1%8A%D1%8F%D1%81%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8F-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8]] с начальным временем 3 дня, инкрементом в 1 день и максимально 3 дня. 
 
 To reach the Ladders page, select the link at the top of the screen highlighted in green here.
 
