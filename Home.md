@@ -44,12 +44,12 @@
 * [О турнирах](https://github.com/Bugatt1/online-go.com/wiki/%D0%A2%D1%83%D1%80%D0%BD%D0%B8%D1%80%D1%8B)
 * [Создание пользовательских турниров](https://github.com/Bugatt1/online-go.com/wiki/%D0%A2%D1%83%D1%80%D0%BD%D0%B8%D1%80%D1%8B#%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D1%85-%D1%82%D1%83%D1%80%D0%BD%D0%B8%D1%80%D0%BE%D0%B2)
 
-### [[Ladders|Ladders]]
-* [[Ladders-basics|Ladders#ladders-basics]]
-* [[Who can you challenge in a ladder?|Ladders#who-can-you-challenge-in-a-ladder]]
-* [[What happens when you challenge someone in a ladder?|Ladders#what-happens-when-you-challenge-someone-in-a-ladder]]
-* [[Withdrawing from a Ladder|Ladders#withdrawing-from-a-ladder]]
-* [[Timing out in a Ladder|Ladders#timing-out-in-a-ladder]]
+### [[Ладдеры|https://github.com/Bugatt1/online-go.com/wiki/%D0%9B%D0%B0%D0%B4%D0%B4%D0%B5%D1%80%D1%8B-OGS]]
+* [[Основы ладдеров|https://github.com/Bugatt1/online-go.com/wiki/%D0%9B%D0%B0%D0%B4%D0%B4%D0%B5%D1%80%D1%8B-OGS#%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-%D0%BB%D0%B0%D0%B4%D0%B4%D0%B5%D1%80%D0%BE%D0%B2]]
+* [[Кому вы можете кидать вызов в ладдере?|https://github.com/Bugatt1/online-go.com/wiki/%D0%9B%D0%B0%D0%B4%D0%B4%D0%B5%D1%80%D1%8B-OGS#%D0%9A%D0%BE%D0%BC%D1%83-%D0%B2%D1%8B-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82%D0%B5-%D0%BA%D0%B8%D0%B4%D0%B0%D1%82%D1%8C-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2-%D0%B2-%D0%BB%D0%B0%D0%B4%D0%B4%D0%B5%D1%80%D0%B5]]
+* [[Что происходит, когда вы кидаете кому-либо вызов в ладдере?|https://github.com/Bugatt1/online-go.com/wiki/%D0%9B%D0%B0%D0%B4%D0%B4%D0%B5%D1%80%D1%8B-OGS#%D0%A7%D1%82%D0%BE-%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%B8%D1%82-%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B2%D1%8B-%D0%BA%D0%B8%D0%B4%D0%B0%D0%B5%D1%82%D0%B5-%D0%BA%D0%BE%D0%BC%D1%83-%D0%BB%D0%B8%D0%B1%D0%BE-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2-%D0%B2-%D0%BB%D0%B0%D0%B4%D0%B4%D0%B5%D1%80%D0%B5]]
+* [[Выход из ладдера|https://github.com/Bugatt1/online-go.com/wiki/%D0%9B%D0%B0%D0%B4%D0%B4%D0%B5%D1%80%D1%8B-OGS#%D0%92%D1%8B%D1%85%D0%BE%D0%B4-%D0%B8%D0%B7-%D0%BB%D0%B0%D0%B4%D0%B4%D0%B5%D1%80%D0%B0]]
+* [[Истечение времени в ладдере|https://github.com/Bugatt1/online-go.com/wiki/%D0%9B%D0%B0%D0%B4%D0%B4%D0%B5%D1%80%D1%8B-OGS#%D0%98%D1%81%D1%82%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B2-%D0%BB%D0%B0%D0%B4%D0%B4%D0%B5%D1%80%D0%B5]]
 
 ### [Advanced Tips and Tricks](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks)
 * [Keyboard Shortcuts](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks#keyboard-shortcuts)
