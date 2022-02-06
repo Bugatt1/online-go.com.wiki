@@ -3,52 +3,52 @@
 
 Ладдеры — отличный способ найти соревновательные матчи на сайте. Их можно считать турниром “Царь горы”. Как только вы присоединитесь к ладдеру, вы начнете с самого низа и попытаетесь проложить себе путь к вершине, бросая вызов игрокам выше вас. Есть 3 ладдера уровня сайта, по одному для каждого размера доски: 19x19, 13x13 и 9x9. Все ладдеры без играются без форы (равные партии) и имеют одинаковые настройки контроля времени: [[Часы Фишера|https://github.com/Bugatt1/online-go.com/wiki/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8-%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B3%D1%80%D1%8B#%D0%9E%D0%B1%D1%8A%D1%8F%D1%81%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8F-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8]] с начальным временем 3 дня, инкрементом в 1 день и максимально 3 дня. 
 
-To reach the Ladders page, select the link at the top of the screen highlighted in green here.
+Чтобы перейти на страницу Ладдеров, перейдите по ссылке в верхней части экрана, выделенной зеленым.
 
-![Ladder link in top bar](https://files.readme.io/wrJPXRs9RiSzNjdJGH1f_Screen%20Shot%202014-11-15%20at%206.09.46%20PM.png)
+![Ссылка на ладдеры](https://files.readme.io/wrJPXRs9RiSzNjdJGH1f_Screen%20Shot%202014-11-15%20at%206.09.46%20PM.png)
 
-On the Ladders page, there is a condensed view of the three ladders.
+На странице Ладдеры представлены 3 ладдера в сжатом виде.
 
-![Ladder view](https://files.readme.io/8YPAXreSSQCstvGd3aIg_Screen%20Shot%202014-11-15%20at%206.13.42%20PM.png)
+![Представление ладдеров](https://files.readme.io/8YPAXreSSQCstvGd3aIg_Screen%20Shot%202014-11-15%20at%206.13.42%20PM.png)
 
-You can join any of the site ladders by clicking on the "Join" button underneath the ladder you want to join.
+Вы можете присоединиться к любому ладдеру сайта, нажав кнопку 'Присоединиться' под ладдером.
 
 
-Who can you challenge in a ladder?
+Кому вы можете кидать вызов в ладдере?
 ==================================
 
-Once you have joined a ladder, you will start at the bottom of the ladder. You can challenge someone by clicking on their username.
+Как только вы присоединитесь к ладдеру, вы начнете с его нижней части. Вы можете бросить вызов кому-либо, нажав на его имя пользователя.
 
-You can challenge players higher than you on the ladder, subject to the following limits:
-* 10 positions higher than you
-* 40% of the players above your position (e.g. if you are 100th, you could challenge the player in 60th place on the ladder)
-* 5 positions lower than where you would be if the ladder was sorted by rating (e.g. if you are the 7th highest-rated player in the ladder, you could challenge for 12th place, even though you are at the bottom of the ladder.)
+Вы можете бросить вызов игрокам, стоящим выше вас по рейтингу, при соблюдении следующих ограничений:
+* 10 позиций выше вас
+* 40% игроков выше вашей позиции (например, если вы на 100-м месте, вы можете бросить вызов игроку на 60-м месте в ладдере)
+* На 5 позиций ниже, чем где бы вы были, если бы ладдер был отсортирован по рейтингу (например, если вы 7-й игрок с самым высоким рейтингом в ладдере, вы можете вызывать 12-е место, даже если вы находитесь внизу ладдера)
 
-Players have a limited number of incoming challenges at a time. You cannot challenge someone if they have already have been challenged by too many other players.
-* 1st to 5th place: 5 incoming challenges max
-* 6th to 10th place: 4 incoming challenges max
-* 11th place and below: 3 incoming challenges max
+У игроков есть ограниченное количество входящих вызовов на игру одновременно. Вы не можете бросить вызов кому-то, если ему уже бросили вызов слишком много других игроков.
+* с 1 по 5 место: максимально 5 входящих вызовов
+* с 6 по 10 место: максимально 4 входящих вызова
+* с 11 места и ниже: максимально 3 входящих вызова
 
-You cannot challenge someone again within 7 days of finishing your last game against them.
+Вы не можете снова бросить вызов кому-либо в течение 7 дней после завершения последней игры против него.
 
-You may only have one active challenge per opponent.
+У вас может быть только один активный вызов для каждого противника.
 
 
-What happens when you challenge someone in a ladder?
+Что происходит, когда вы кидаете кому-либо вызов в ладдере?
 ====================================================
 
-Ladder challenges are automatically accepted by the person you are challenging. Likewise, anytime another user challenges you the challenge will be automatically accepted. You will receive a notification when this happens.
+Вызовы в ладдере автоматически принимаются игроками, которым вы кидаете вызов. Точно так же каждый раз, когда другой пользователь бросает вам вызов, вызов будет автоматически принят. Вы получите уведомление, когда это произойдет.
 
 
-Withdrawing from a Ladder
+Выход из ладдера
 =========================
 
-Withdrawing from a ladder will not automatically resign you from any ladder games you are playing. If a person you were playing withdraws from the ladder, then your game becomes a normal game and will not count towards ladder position.
+Выход из ладдера  не приведет к автоматической сдаче в любых ладдерных партиях, которые вы играете. Если человек, с которым вы играли, выходит из ладдера, ваша партия становится обычной и не будет учитываться при определении позиции в ладдере.
 
 
-Timing out in a Ladder
+Истечение времени в ладдере
 ======================
 
-If you time out in a ladder game, you will be automatically removed from the ladder. Any other ladder games you are playing will continue as normal games. If you wish to rejoin the ladder, you must do so from the bottom.
+Если у вас истекло время в ладдерной партии, вы автоматически будете исключены из ладдера. Все ваши остальные ладдерные партии станут обычными партиями. Если вы хотите перезайти в ладдер, вам придется начинать с самого низа.
 
-However, a reprieve is offered. If you rejoin the ladder and then win a challenge you were previously playing, then you will jump up to the new position.
+Однако предлагается отсрочка. Если вы снова присоединитесь к ладдеру, а затем выиграете партию, которую ранее играли, вы перейдете на новую позицию.
