@@ -1,7 +1,7 @@
-Ladders Basics
+Основы ладдеров
 ==============
 
-Ladders are a great way to find competitive matches on the site. They can be thought of as a “King of the Hill” ongoing tournament. Once you join a ladder you start at the very bottom and try to work your way to the top by challenging players above you. There are 3 site-wide ladders, one for each board size: 19x19, 13x13, and 9x9. All ladders are without handicap stones (even games) and have the same correspondence time control settings: [[Fischer|Finding-(starting)-a-game#basic-time-controls-explained]] with 3 day start time, 1 day increment and a max of 3 days. 
+Ладдеры — отличный способ найти соревновательные матчи на сайте. Их можно считать турниром “Царь горы”. Как только вы присоединитесь к ладдеру, вы начнете с самого низа и попытаетесь проложить себе путь к вершине, бросая вызов игрокам выше вас. There are 3 site-wide ladders, one for each board size: 19x19, 13x13, and 9x9. All ladders are without handicap stones (even games) and have the same correspondence time control settings: [[Fischer|Finding-(starting)-a-game#basic-time-controls-explained]] with 3 day start time, 1 day increment and a max of 3 days. 
 
 To reach the Ladders page, select the link at the top of the screen highlighted in green here.
 
