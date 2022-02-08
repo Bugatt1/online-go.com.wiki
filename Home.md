@@ -64,4 +64,4 @@
 
 ***
 
-_Этот раздел документации не появился бы без огромной помощи наших игроков. Всем им большая благодарность. Отдельное спасибо: [Conrad_Melville](https://online-go.com/player/391401/), [Flovo](https://online-go.com/player/449941/), [Kosh](https://online-go.com/player/497519/), [Metaphysical Simplicity](https://online-go.com/player/479173/). Не стесняйтесь отправить им слова благодарности. И большинство ошибок, вероятно, ложится на мою голову, и вы можете написать мне в личные сообщения с любыми идеями/комментариями - [AdamR](https://online-go.com/player/360861/)_
+_Этот раздел документации не появился бы без огромной помощи наших игроков. Всем им большая благодарность. Отдельное спасибо: [Conrad_Melville](https://online-go.com/player/391401/), [Flovo](https://online-go.com/player/449941/), [Kosh](https://online-go.com/player/497519/), [Metaphysical Simplicity](https://online-go.com/player/479173/). Не стесняйтесь отправить им слова благодарности. Большинство ошибок, вероятно, ложится на мою голову - вы можете написать мне в личные сообщения с любыми идеями/комментариями - [AdamR](https://online-go.com/player/360861/)_
